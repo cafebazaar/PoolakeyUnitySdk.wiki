@@ -6,3 +6,4 @@
 ### Pages
 
 * **[Import Unity Package](https://github.com/cafebazaar/PoolakeyUnitySdk/wiki/Home)**
+* **[Connect to Poolakey](https://github.com/cafebazaar/PoolakeyUnitySdk/wiki/Connection)**
