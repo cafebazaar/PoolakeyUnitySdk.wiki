@@ -7,3 +7,4 @@
 
 * **[Import Unity Package](https://github.com/cafebazaar/PoolakeyUnitySdk/wiki/Home)**
 * **[Connect to Poolakey](https://github.com/cafebazaar/PoolakeyUnitySdk/wiki/Connection)**
+* **[Get SKU-Details](https://github.com/cafebazaar/PoolakeyUnitySdk/wiki/Get-SKU-Details)**
