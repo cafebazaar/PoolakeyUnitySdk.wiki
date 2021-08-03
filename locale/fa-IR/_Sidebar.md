@@ -9,3 +9,4 @@
 **<p dir="rtl">•&nbsp;&nbsp;&nbsp;[اتصال به پولکی](https://github.com/cafebazaar/PoolakeyUnitySdk/wiki/اتصال-به-پولکی)**
 **<p dir="rtl">•&nbsp;&nbsp;&nbsp;[دریافت اطلاعات محصول](https://github.com/cafebazaar/PoolakeyUnitySdk/wiki/دریافت-اطلاعات-محصول)**
 **<p dir="rtl">•&nbsp;&nbsp;&nbsp;[دریافت اطلاعات خرید یا اشتراک بازیکن](https://github.com/cafebazaar/PoolakeyUnitySdk/wiki/دریافت-اطلاعات-خرید-یا-اشتراک-بازیکن)**
+**<p dir="rtl">•&nbsp;&nbsp;&nbsp;[خرید یا اشتراک محصول](https://github.com/cafebazaar/PoolakeyUnitySdk/wiki/خرید-یا-اشتراک-محصول)**
