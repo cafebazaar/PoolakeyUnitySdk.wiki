@@ -1,13 +1,13 @@
 ## Get Player Purchases :
 <br/>
 
-You can query player's purchased products by using `GetOwnedProducts` function in Payment class:
+You can query player's purchased products by using `GetPurchases` function in Payment class:
 
 `type` -> Select product type. default value is `Payment.Type.inApp`.  
 
 Using async :
 ```c#
-var result = await payment.GetOwnedProducts();
+var result = await payment.GetPurchases();
 Debug.Log($"{result.message}, {result.stackTrace}");
 if (result.status == Status.Success)
 {
@@ -21,7 +21,7 @@ if (result.status == Status.Success)
 Using callback :
 
 ```c#
-_ = payment.GetOwnedProducts(Payment.Type.inApp, OnReceiveOwnedProducts);
+_ = payment.GetPurchases(Payment.Type.inApp, OnReceiveOwnedProducts);
 void OnReceiveOwnedProducts(OwnedProductsResult result)
 {
     Debug.Log($"{result.message}, {result.stackTrace}");
@@ -42,13 +42,13 @@ void OnReceiveOwnedProducts(OwnedProductsResult result)
 ## Get Player Subscriptions :
 <br/>
 
-You can query player's subscribed products by using `GetOwnedProducts` function in Payment class:
+You can query player's subscribed products by using `GetPurchases` function in Payment class:
 
 `type` -> Select product type. You have to set `Payment.Type.subscription` for get player subscription items.  
 
 Using async :
 ```c#
-var result = await payment.GetOwnedProducts(Payment.Type.subscription);
+var result = await payment.GetPurchases(Payment.Type.subscription);
 Debug.Log($"{result.message}, {result.stackTrace}");
 if (result.status == Status.Success)
 {
@@ -62,7 +62,7 @@ if (result.status == Status.Success)
 Using callback :
 
 ```c#
-_ = payment.GetOwnedProducts(Payment.Type.subscription, OnReceiveOwnedProducts);
+_ = payment.GetPurchases(Payment.Type.subscription, OnReceiveOwnedProducts);
 void OnReceiveOwnedProducts(OwnedProductsResult result)
 {
     Debug.Log($"{result.message}, {result.stackTrace}");
