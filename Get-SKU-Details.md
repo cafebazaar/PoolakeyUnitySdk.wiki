@@ -31,6 +31,33 @@ void OnReceiveSkuDetails(SKUDetailsResult result)
 }
 ```
 <br/>
+You can pass multiple product ids sperated by comma to it like this:
+
+```c#
+var result = await payment.GetSkuDetails("PRODUCT_ID1,PRODUCT_ID2");
+Debug.Log($"{result.message}, {result.stackTrace}");
+if (result.status == Status.Success)
+{
+    foreach (var sku in result.data)
+    {
+        Debug.Log(sku.ToString());
+    }
+}
+```
+
+There is an oveloaded method which accepts IEnumerable<string> as productIds that you can use as well:
+
+```c#
+var result = await payment.GetSkuDetails(new List<string>{"PRODUCT_ID1","PRODUCT_ID2"});
+Debug.Log($"{result.message}, {result.stackTrace}");
+if (result.status == Status.Success)
+{
+    foreach (var sku in result.data)
+    {
+        Debug.Log(sku.ToString());
+    }
+}
+```
 
 ***
 <br/>
